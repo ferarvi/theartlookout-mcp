@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.theartlookout/open-calls",
+  "title": "The Art Lookout",
+  "description": "Read-only catalog of verified European and international art residencies, grants, and open calls.",
+  "websiteUrl": "https://mcp.theartlookout.app/",
+  "repository": {
+    "url": "https://github.com/ferarvi/theartlookout-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.theartlookout.app/mcp"
+    }
+  ]
+}
