@@ -16,9 +16,9 @@ A **read-only, daily-updated Model Context Protocol (MCP) server** for discoveri
 
 ## Why this exists
 
-General-purpose AI assistants often hallucinate outdated deadlines, miss regional arts councils, or mix paid-entry calls with funded grants. **The Art Lookout MCP** gives Claude, ChatGPT, and any MCP client a clean, factual, daily-synced catalog sourced directly from **18 European arts councils, ministries, universities, and professional associations**:
+General-purpose AI assistants often hallucinate outdated deadlines, miss regional arts councils, or mix paid-entry calls with funded grants. **The Art Lookout MCP** gives Claude, ChatGPT, and any MCP client a clean, factual, daily-synced catalog sourced directly from **17 European arts councils, ministries, universities, and professional associations**:
 
-- **~195+ active open calls** (100+ no-fee · 100+ funded · ~39 residencies · 20+ rolling year-round grants)
+- **~165+ active open calls** (no-fee grants, funded residencies, awards, and rolling year-round stipends)
 - **Structured facts** extracted once per call: participation fee in EUR, application fee, guaranteed stipend/grant, competitive prize, stay duration range (weeks), travel/production/accommodation/exhibition coverage, eligibility requirements, and EN/DE summaries
 - **Direct attribution:** every result links straight to the original publishing institution
 
@@ -53,7 +53,7 @@ General-purpose AI assistants often hallucinate outdated deadlines, miss regiona
 ## Try asking your assistant
 
 - **Funded & no-fee across Europe:**
-  > “Use The Art Lookout to find funded art residencies or grants in Austria, Germany, France, or Switzerland with no fee, and include direct links.”
+  > “Use The Art Lookout to find funded art residencies or grants in Austria, Germany, Switzerland, or the Netherlands with no fee, and include direct links.”
 - **Closing soon:**
   > “Check The Art Lookout for visual art open calls and awards closing in the next 14 days, sorted by deadline with funding amounts.”
 - **Matched to an artist profile:**
@@ -76,21 +76,20 @@ All four tools are annotated `readOnlyHint: true`, `destructiveHint: false`, `id
 
 ```json
 {
-  "id": 2765,
-  "title": "Résidence Tiny Spaces",
-  "url": "https://tinyspaces.eu/open-call/",
-  "country": "Europe",
+  "id": 2684,
+  "title": "Artist-in-Residence 2027 in Dötlingen",
+  "url": "https://www.doetlinger-gartenkultour.de/bewerbung/2027-artist-in-residence-aussschreibung/",
+  "country": "Germany",
   "category": "residency",
-  "deadline": "2026-12-31",
+  "deadline": "2027-01-31",
   "terms": {
     "fee_eur": 0,
-    "grant_eur": 3000,
-    "duration_min_weeks": 4,
-    "duration_max_weeks": 4,
-    "covers_travel": "yes",
+    "grant_eur": 2000,
+    "duration_min_weeks": 5,
+    "duration_max_weeks": 5,
+    "covers_production": "yes",
     "covers_accommodation": "yes",
-    "includes_exhibition": "yes",
-    "requirements": "Artists resident in an EU or Creative Europe country."
+    "requirements": "Professional artists with a focus on landscape painting. No nationality or age restrictions stated."
   }
 }
 ```
@@ -111,7 +110,6 @@ The public MCP catalog includes **only** authorized primary institutional source
 
 - **Austria:** BMWKMS (Grants & Open Calls), Stadt Wien Kultur (MA 7), Land Salzburg Kultur, Land Steiermark Kultur, Land Tirol Kultur, Kunst und Kultur Kärnten, Die Angewandte Wien, Kunstuniversität Linz, Kulturvernetzung Niederösterreich
 - **Germany:** Stiftung Kunstfonds, Senatsverwaltung für Kultur Berlin, BBK Berlin · Open Calls
-- **France:** CNAP (Centre national des arts plastiques)
 - **Switzerland:** Pro Helvetia (Swiss Arts Council)
 - **Netherlands:** Mondriaan Fund
 - **Denmark:** Danish Arts Foundation (Kunst.dk)
